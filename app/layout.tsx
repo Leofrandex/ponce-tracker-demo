@@ -2,18 +2,18 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ponzivenzo Smart Tracker",
+  title: "Ponce & Benzo Smart Tracker",
   description: "Hub del Mercaderista — Gestión de rutas y visitas en campo",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
-    statusBarStyle: "black-translucent",
-    title: "PV Tracker",
+    statusBarStyle: "default",
+    title: "P&B Tracker",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#6c47ff",
+  themeColor: "#00205C",
   width: "device-width",
   initialScale: 1,
   maximumScale: 1,
