@@ -20,7 +20,7 @@ export default function PerfilPage() {
   ];
 
   return (
-    <div style={{ minHeight: "100vh", minHeight: "100dvh", background: "var(--bg-base)", display: "flex", flexDirection: "column" }}>
+    <div style={{ minHeight: "100dvh", background: "var(--bg-base)", display: "flex", flexDirection: "column" }}>
       {/* Header */}
       <header style={{
         display: "flex",
